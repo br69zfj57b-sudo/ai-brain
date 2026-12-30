@@ -5,7 +5,7 @@ category: wallets
 status: proven
 trust: reviewed
 created_at: "2026-12-30 13:22 CET"
-updated_at: "2026-12-30 20:51 CET"
+updated_at: "2026-12-30 21:02 CET"
 tags: [wallet, proven, megga]
 meta_address: DwjGGePnSPuuu12ZNdKXdL7uLDgmUVHVB3M6EijUVFDP
 meta_label: "megga's Personal Vault #129"
@@ -27,19 +27,19 @@ Full Solana address: `DwjGGePnSPuuu12ZNdKXdL7uLDgmUVHVB3M6EijUVFDP`. Linked to t
 - **[proven]** `f_582387ce8978`: Under trader megga, wallet DwjGGePnSPuuu12ZNdKXdL7uLDgmUVHVB3M6EijUVFDP is labeled 'megga's Personal Vault #129' (role: funder) with ownership verdict 'proven' (Strong link (shared funder) to a proven wallet, confirmed on the blockchain.).
   - source: `tracker.db:wallet_nodes#grp_2f59e68011294c63:DwjGGePnSPuuu12ZNdKXdL7uLDgmUVHVB3M6EijUVFDP`
   - valid_from: `2026-12-30 13:22 CET`
-  - saved_at: `2026-12-30 20:51 CET`
+  - saved_at: `2026-12-30 21:02 CET`
 - **[proven]** `f_ddaa18b059e9`: Proven link from 2B6s7mQWp2fcnHMSTH6kBmWLEJV7HG9cSiGT52UfrEMg: Sent 0.07 SOL directly (1 transfer). Sample tx: 2tZHCmqsysS5jueR1xoQ5YYyuiXo2kRKSizLNxdozdYipcvX2ttd5cMSDfgbJFgF6hDzR1tF1gus5jnSATxVQRkk
   - source: `tracker.db:wallet_edges#grp_2f59e68011294c63::2B6s7mQWp2fcnHMSTH6kBmWLEJV7HG9cSiGT52UfrEMg::DwjGGePnSPuuu12ZNdKXdL7uLDgmUVHVB3M6EijUVFDP::direct_transfer`
   - valid_from: `2026-12-28 20:59 CET`
-  - saved_at: `2026-12-30 20:51 CET`
+  - saved_at: `2026-12-30 21:02 CET`
 - **[proven]** `f_3cf4a2890d69`: Proven link from Fbzju3t9K96EScS3MR7D3tLremV8D9vbqdrm4LMkZVWd: Funded from the same private wallet (2B6s...rEMg). Sample tx: 1kYGWNEMQQvfKwbqx1yyy5UA8Beo2AGoCmA4mejYx6rHtDe9FRx87moxsv3K6LDJjnK8Kjvo4x12NjCXJzfSveG
   - source: `tracker.db:wallet_edges#grp_2f59e68011294c63::DwjGGePnSPuuu12ZNdKXdL7uLDgmUVHVB3M6EijUVFDP::Fbzju3t9K96EScS3MR7D3tLremV8D9vbqdrm4LMkZVWd::shared_funder`
   - valid_from: `2026-12-28 20:59 CET`
-  - saved_at: `2026-12-30 20:51 CET`
+  - saved_at: `2026-12-30 21:02 CET`
 - **[unproven]** `f_9f0ec725d6cd`: Also has 12 non-proven (strong/possible) link(s) in tracker.db.
   - source: `tracker.db:wallet_edges#wallet=DwjGGePnSPuuu12ZNdKXdL7uLDgmUVHVB3M6EijUVFDP`
-  - valid_from: `2026-12-30 20:51 CET`
-  - saved_at: `2026-12-30 20:51 CET`
+  - valid_from: `2026-12-30 21:02 CET`
+  - saved_at: `2026-12-30 21:02 CET`
 
 ## Conclusions
 

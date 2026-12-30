@@ -5,7 +5,7 @@ category: wallets
 status: unproven
 trust: reviewed
 created_at: "2026-12-30 13:22 CET"
-updated_at: "2026-12-30 20:51 CET"
+updated_at: "2026-12-30 21:02 CET"
 tags: [wallet, unproven, cented]
 meta_address: 3P6eMtr94jQCciqZtYxHeXLsAy6EkMJwqZA72Uuf64Hp
 meta_label: "cented's Trading Wallet #5"
@@ -27,11 +27,11 @@ Full Solana address: `3P6eMtr94jQCciqZtYxHeXLsAy6EkMJwqZA72Uuf64Hp`. Linked to t
 - **[unproven]** `f_3f72920d078c`: Under trader cented, wallet 3P6eMtr94jQCciqZtYxHeXLsAy6EkMJwqZA72Uuf64Hp is labeled 'cented's Trading Wallet #5' (role: side_wallet) with ownership verdict 'not_proven' (No strong link to Main or a proven wallet. weak link type: ata_sponsor).
   - source: `tracker.db:wallet_nodes#grp_18234c9626bb4f6c:3P6eMtr94jQCciqZtYxHeXLsAy6EkMJwqZA72Uuf64Hp`
   - valid_from: `2026-12-30 13:22 CET`
-  - saved_at: `2026-12-30 20:51 CET`
+  - saved_at: `2026-12-30 21:02 CET`
 - **[unproven]** `f_d7bd69143d7a`: Also has 1 non-proven (strong/possible) link(s) in tracker.db.
   - source: `tracker.db:wallet_edges#wallet=3P6eMtr94jQCciqZtYxHeXLsAy6EkMJwqZA72Uuf64Hp`
-  - valid_from: `2026-12-30 20:51 CET`
-  - saved_at: `2026-12-30 20:51 CET`
+  - valid_from: `2026-12-30 21:02 CET`
+  - saved_at: `2026-12-30 21:02 CET`
 
 ## Conclusions
 

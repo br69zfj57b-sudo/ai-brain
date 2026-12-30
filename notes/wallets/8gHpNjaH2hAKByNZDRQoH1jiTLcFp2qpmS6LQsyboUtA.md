@@ -5,7 +5,7 @@ category: wallets
 status: proven
 trust: reviewed
 created_at: "2026-12-30 13:22 CET"
-updated_at: "2026-12-30 20:51 CET"
+updated_at: "2026-12-30 21:02 CET"
 tags: [wallet, proven, megga]
 meta_address: 8gHpNjaH2hAKByNZDRQoH1jiTLcFp2qpmS6LQsyboUtA
 meta_label: "megga's Personal Vault #78"
@@ -27,19 +27,19 @@ Full Solana address: `8gHpNjaH2hAKByNZDRQoH1jiTLcFp2qpmS6LQsyboUtA`. Linked to t
 - **[proven]** `f_6c4b23abf6cb`: Under trader megga, wallet 8gHpNjaH2hAKByNZDRQoH1jiTLcFp2qpmS6LQsyboUtA is labeled 'megga's Personal Vault #78' (role: funder) with ownership verdict 'proven' (Strong link (direct transfer) to a proven wallet, confirmed on the blockchain.).
   - source: `tracker.db:wallet_nodes#grp_2f59e68011294c63:8gHpNjaH2hAKByNZDRQoH1jiTLcFp2qpmS6LQsyboUtA`
   - valid_from: `2026-12-30 13:22 CET`
-  - saved_at: `2026-12-30 20:51 CET`
+  - saved_at: `2026-12-30 21:02 CET`
 - **[partial]** `f_bb9f8562be75`: 30-day trade stats for 8gHpNjaH2hAKByNZDRQoH1jiTLcFp2qpmS6LQsyboUtA (megga): 0 buys, 0 sells, volume $0.00, realized PnL $0.00 (stats status: 30d-only).
   - source: `tracker.db:wallet_nodes#grp_2f59e68011294c63:8gHpNjaH2hAKByNZDRQoH1jiTLcFp2qpmS6LQsyboUtA`
   - valid_from: `2026-12-30 19:47 CET`
-  - saved_at: `2026-12-30 20:51 CET`
+  - saved_at: `2026-12-30 21:02 CET`
 - **[proven]** `f_b8bb9e3be401`: Proven link from 93WzrSYKEeKaBFXgFMjth1PDAkxhsz5oNC3y9zykKaZ6: Sent 0.40 SOL directly (2 transfers). Sample tx: UiGrvLbKDm3GxJy9xXPEiAavGAJVtVxtEKaE77t7dCBkMeDU5zcC254MwdxdbUZhfrRk52q29oc8cM5e59QfsK6
   - source: `tracker.db:wallet_edges#grp_2f59e68011294c63::8gHpNjaH2hAKByNZDRQoH1jiTLcFp2qpmS6LQsyboUtA::93WzrSYKEeKaBFXgFMjth1PDAkxhsz5oNC3y9zykKaZ6::direct_transfer`
   - valid_from: `2025-02-28 03:00 CET`
-  - saved_at: `2026-12-30 20:51 CET`
+  - saved_at: `2026-12-30 21:02 CET`
 - **[unproven]** `f_31b4bd0b0110`: Also has 12 non-proven (strong/possible) link(s) in tracker.db.
   - source: `tracker.db:wallet_edges#wallet=8gHpNjaH2hAKByNZDRQoH1jiTLcFp2qpmS6LQsyboUtA`
-  - valid_from: `2026-12-30 20:51 CET`
-  - saved_at: `2026-12-30 20:51 CET`
+  - valid_from: `2026-12-30 21:02 CET`
+  - saved_at: `2026-12-30 21:02 CET`
 
 ## Conclusions
 
