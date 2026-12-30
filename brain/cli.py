@@ -26,6 +26,10 @@ def _build_parser() -> argparse.ArgumentParser:
     p_ing = sub.add_parser("ingest", help="Incrementally ingest configured read-only sources")
     p_ing.add_argument("--force", action="store_true", help="Re-ingest even if source hash is unchanged")
 
+    p_sync = sub.add_parser("sync", help="Refresh, check for secrets, test, and save changes to GitHub")
+    p_sync.add_argument("--sources-only-changed", action="store_true",
+                        help="Quick check: do a full sync only if sources, brain files, or unsent commits changed")
+
     sub.add_parser("rebuild", help="Rebuild SQLite FTS5 index from notes/ and inbox/")
 
     p_s = sub.add_parser("search", help="Exact + FTS5 search showing sources for every hit")
@@ -106,6 +110,10 @@ def main(argv: list[str] | None = None) -> int:
     config = load_config(config_path=args.config, root_override=args.root)
 
     try:
+        if args.command == "sync":
+            from brain.sync import run_sync
+            return run_sync(config, lightweight=args.sources_only_changed, config_arg=args.config)
+
         if args.command == "scan-secrets":
             return _cmd_scan_secrets(args, config.root)
 

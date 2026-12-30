@@ -56,3 +56,62 @@ python3 -m unittest discover -s brain/tests -p "test_*.py" -v
 1. **Git backup (recommended):** Commit `notes/`, `inbox/`, `brain/`, `bin/`, `prompts/`, `START-HERE.md`, `README.md`, and `config.json` to your private GitHub repo. The `index/` folder is gitignored because `./bin/brain rebuild` recreates it in under a second from the Markdown notes.
 2. **Offline archive backup:** Create a clean tarball excluding `.git`, `__pycache__`, and `index/`, then verify it with `./bin/brain scan-secrets --tarball <file>.tar.gz`.
 3. **Browsing in Obsidian (later):** Open the `notes/` folder (or the repo root) as a local Obsidian vault on your Mac mini to read and explore the `[[links]]`.
+
+## How Updates Work
+
+Run the sync right after each finished piece of work. There is no hourly check.
+
+```bash
+/workspace/brain/bin/brain sync
+```
+
+This command:
+1. Reads only changed sources.
+2. Checks the brain for secrets and stops if it finds any.
+3. Runs the tests and stops if they fail.
+4. Saves a local git commit only when files changed.
+5. Sends that commit to the private [ai-brain GitHub repo](https://github.com/br69zfj57b-sudo/ai-brain). If nothing changed, it makes no commit and sends nothing.
+
+If sending to GitHub fails, the commit stays on the box and the next sync tries again. If GitHub also has new changes, sync merges them; on a conflict it stops and keeps the local notes. It never forces a push. Only one sync can run at a time because it uses the lock `.git/brain-sync.lock`. A second run exits and should be retried after the first finishes.
+
+GitHub access comes from the `BRAIN_GITHUB_TOKEN` environment variable at runtime. It is not saved in the repo or in git settings.
+
+The local log is `/workspace/brain/logs/sync.log`, which git does not save.
+
+For a quicker check between updates:
+
+```bash
+/workspace/brain/bin/brain sync --sources-only-changed
+```
+
+This quickly compares file times and sizes. It runs the full sync only if a source changed, the brain has unsaved files, or a commit has not reached GitHub.
+
+### Twice-daily check of Mac folders
+
+The three Mac Desktop folders — `PumpFun-Launch-System`, `Block-0-Desk`, and `Memescope-Bundle-Radar` — are meant to be checked twice a day. They are read-only. The box keeps copies in `/workspace/brain-sources/desktop/`; those copies change only when an archive from the Mac is applied.
+
+One-time setup: copy `bin/mac-refresh.sh` to `/Users/nardok/.brain-refresh/mac-refresh.sh` on the Mac.
+
+1. **On the Mac**, pack text files changed since the last check:
+
+   ```bash
+   bash /Users/nardok/.brain-refresh/mac-refresh.sh
+   ```
+
+   The first run packs all eligible text files. Later runs remember where the previous run started. To choose a starting time yourself, add `--since 2026-12-30T17:38:00+01:00` or Unix seconds. A time without a zone is Europe/Berlin.
+
+   The script leaves out `.env*`, `node_modules`, `.git`, lockfiles, binaries, links, and files that appear to contain secrets. It writes a `.tar.gz` archive into `/Users/nardok/.brain-refresh/` and prints the archive path.
+
+2. **Copy that archive** from the Mac to the box, for example to `/workspace/brain-sources/mac-refresh.tar.gz`.
+
+3. **On the box**, apply it:
+
+   ```bash
+   /workspace/brain/bin/apply-mac-refresh.sh /workspace/brain-sources/mac-refresh.tar.gz
+   ```
+
+   This checks the whole archive, updates the box copies, backs up replaced copies under `/workspace/brain-sources/mac-refresh-backups/`, and runs `brain sync --sources-only-changed`. Identical files are left alone. Files deleted on the Mac are not deleted from the box copies.
+
+## Fresh Clone
+
+After cloning on another computer, enable the secret-blocking commit check with `git config core.hooksPath .githooks`.

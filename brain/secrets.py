@@ -33,7 +33,7 @@ FORBIDDEN_PATH_RE = re.compile(
 
 SECRET_PATTERNS: list[tuple[str, re.Pattern[str]]] = [
     ("private_key_block", re.compile(r"-----BEGIN [A-Z0-9 ]*PRIVATE KEY-----")),
-    ("helius_env_assignment", re.compile(r"\bHELIUS_API_KEY(?:_2)?\s*[:=]\s*['\"]?[A-Za-z0-9_\-]{8,}", re.IGNORECASE)),
+    ("helius_env_assignment", re.compile(r"\bHELIUS_API_KEY(?:_[234])?\s*[:=]\s*['\"]?[A-Za-z0-9_\-]{8,}", re.IGNORECASE)),
     ("helius_url_key", re.compile(r"helius-rpc\.com[^\s\"']*[?&]api-key=[A-Za-z0-9_\-]{8,}", re.IGNORECASE)),
     ("generic_api_key_assignment", re.compile(r"\b(?:api[_-]?key|secret[_-]?key|access[_-]?token|auth[_-]?token|private[_-]?key)\s*[:=]\s*['\"]?[A-Za-z0-9_\-]{16,}['\"]?", re.IGNORECASE)),
     ("openai_or_anthropic_key", re.compile(r"\bsk-(?:ant-)?[A-Za-z0-9_\-]{20,}\b")),
@@ -44,8 +44,11 @@ SECRET_PATTERNS: list[tuple[str, re.Pattern[str]]] = [
 ]
 
 WATCHED_ENV_VARS = (
+    "BRAIN_GITHUB_TOKEN",
     "HELIUS_API_KEY",
     "HELIUS_API_KEY_2",
+    "HELIUS_API_KEY_3",
+    "HELIUS_API_KEY_4",
     "OPENAI_API_KEY",
     "ANTHROPIC_API_KEY",
     "GITHUB_TOKEN",

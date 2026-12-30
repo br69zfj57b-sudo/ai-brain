@@ -33,3 +33,6 @@ venv/
 Thumbs.db
 *.tmp
 *.swp
+
+# Local sync logs and refresh state
+/logs/

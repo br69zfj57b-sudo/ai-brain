@@ -31,3 +31,7 @@ Read this short note first at the start of any session. Keep it under 200 lines.
 - `./bin/brain review` — List conflicts, unproven wallets, interim facts, unreviewed inbox items, and stale facts.
 - `./bin/brain map` — Refresh `map/graph.json` and `map/bubble-map.html`.
 - `./bin/brain rebuild` — Rebuild the local `index/brain.sqlite` search database from `notes/` and `inbox/`.
+
+## Keeping the Brain Updated
+
+After finishing each piece of work, run /workspace/brain/bin/brain sync. It reads changed sources, checks for secrets, runs tests, and saves to the private GitHub repo only when something changed. The three Mac Desktop folders stay read-only and are refreshed twice a day with the steps in README.md.
