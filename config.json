@@ -48,10 +48,10 @@
       {
         "path": "/workspace/decu-ownership/STATUS.md",
         "project": "axiom-wallet-tracker",
-        "default_status": "partial",
+        "default_status": "proven",
         "category": "findings",
-        "label": "decu Ownership Work Status (INTERIM)",
-        "interim": true
+        "label": "decu Ownership Work Status (FINAL)",
+        "interim": false
       },
       {
         "path": "/workspace/decu-ownership/decu-ownership-report.md",
