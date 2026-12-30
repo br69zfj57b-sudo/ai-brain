@@ -5,7 +5,7 @@ category: wallets
 status: proven
 trust: reviewed
 created_at: "2026-12-30 13:22 CET"
-updated_at: "2026-12-30 17:46 CET"
+updated_at: "2026-12-30 19:49 CET"
 tags: [wallet, proven, cented]
 meta_address: 3P6eNDgWMdY2v8ooPnDyioVZ1AkqigUpHgAR9RnXbLHp
 meta_label: "cented's Trading Wallet #6"
@@ -27,15 +27,15 @@ Full Solana address: `3P6eNDgWMdY2v8ooPnDyioVZ1AkqigUpHgAR9RnXbLHp`. Linked to t
 - **[proven]** `f_8bedfb9ace1f`: Under trader cented, wallet 3P6eNDgWMdY2v8ooPnDyioVZ1AkqigUpHgAR9RnXbLHp is labeled 'cented's Trading Wallet #6' (role: side_wallet) with ownership verdict 'proven' (Strong link (direct transfer) to a proven wallet, confirmed on the blockchain.).
   - source: `tracker.db:wallet_nodes#grp_18234c9626bb4f6c:3P6eNDgWMdY2v8ooPnDyioVZ1AkqigUpHgAR9RnXbLHp`
   - valid_from: `2026-12-30 13:22 CET`
-  - saved_at: `2026-12-30 17:46 CET`
+  - saved_at: `2026-12-30 19:49 CET`
 - **[proven]** `f_a75168b0624f`: 30-day trade stats for 3P6eNDgWMdY2v8ooPnDyioVZ1AkqigUpHgAR9RnXbLHp (cented): 2 buys, 4 sells, volume $0.73, realized PnL $-0.24 (stats status: complete).
   - source: `tracker.db:wallet_nodes#grp_18234c9626bb4f6c:3P6eNDgWMdY2v8ooPnDyioVZ1AkqigUpHgAR9RnXbLHp`
-  - valid_from: `2026-12-30 13:22 CET`
-  - saved_at: `2026-12-30 17:46 CET`
+  - valid_from: `2026-12-30 19:47 CET`
+  - saved_at: `2026-12-30 19:49 CET`
 - **[proven]** `f_f43b214487a6`: Proven link to 8vMzLQ3GJ1UW3qnfSSVcwyhLTJEwTpnSn5pDLogGAHLS: Transferred tokens directly (1 transfer). Sample tx: 5ivCo6W9cQm68E5PmdhFCKcc9TCFF1eQqa4qPkCJSBKzUEwApG8KodES2C3CP8GsZ3UQRdzRUcmLTyKzxMwSDpjs
   - source: `tracker.db:wallet_edges#grp_18234c9626bb4f6c::3P6eNDgWMdY2v8ooPnDyioVZ1AkqigUpHgAR9RnXbLHp::8vMzLQ3GJ1UW3qnfSSVcwyhLTJEwTpnSn5pDLogGAHLS::direct_transfer`
   - valid_from: `2026-08-12 23:38 CEST`
-  - saved_at: `2026-12-30 17:46 CET`
+  - saved_at: `2026-12-30 19:49 CET`
 
 ## Conclusions
 

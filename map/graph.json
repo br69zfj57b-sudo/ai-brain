@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30 18:16 CET",
+  "generated_at": "2026-12-30 19:49 CET",
   "counts": {
     "traders": 3,
     "wallets_total": 319,
@@ -90,7 +90,7 @@
         "megga"
       ],
       "shared": false,
-      "vol_30d_usd": 9035.36,
+      "vol_30d_usd": 5767.66,
       "proven_links": 1,
       "path": "notes/wallets/23rMEi83oaD4i8iiQZfXKn8EffEFz22XVbkatxPghCbs.md"
     },
@@ -532,7 +532,7 @@
         "cented"
       ],
       "shared": false,
-      "vol_30d_usd": 77637.58,
+      "vol_30d_usd": 77438.96,
       "proven_links": 12,
       "path": "notes/wallets/3P6etC8pn8ofp9uVE12kEqwd79KaWBNwHCYNTn4cn4Hp.md"
     },
@@ -541,15 +541,15 @@
       "type": "wallet",
       "address": "3RGKCFrsZVHrQiZTmfCoNvSbTCukPFwk24rUcpgzNQcd",
       "short_addr": "3RGKCF...NQcd",
-      "label": "megga's Personal Vault #26",
-      "role": "funder",
+      "label": "megga's Trading Wallet #26",
+      "role": "side_wallet",
       "wallet_seq": "26",
       "status": "proven",
       "traders": [
         "megga"
       ],
       "shared": false,
-      "vol_30d_usd": 0.0,
+      "vol_30d_usd": 36.94,
       "proven_links": 2,
       "path": "notes/wallets/3RGKCFrsZVHrQiZTmfCoNvSbTCukPFwk24rUcpgzNQcd.md"
     },
@@ -889,7 +889,7 @@
         "megga"
       ],
       "shared": false,
-      "vol_30d_usd": 43565.06,
+      "vol_30d_usd": 41312.83,
       "proven_links": 1,
       "path": "notes/wallets/3vZ6kJt9E6B5GxvgSzzCkH9kY1HD3QDJQR1LoAiu5j32.md"
     },
@@ -1144,7 +1144,7 @@
         "decu"
       ],
       "shared": false,
-      "vol_30d_usd": 0.0,
+      "vol_30d_usd": 380756.76,
       "proven_links": 0,
       "path": "notes/wallets/4cTuSjRoxbqdiN1UcfnMtVUQtB6DSRDVtcCZUXLEhZbr.md"
     },
@@ -1229,7 +1229,7 @@
         "megga"
       ],
       "shared": false,
-      "vol_30d_usd": 12.52,
+      "vol_30d_usd": 4.11,
       "proven_links": 1,
       "path": "notes/wallets/4pUCFzQYaug5LNfsvwAjqhyQAxBo6YSn18iUE51BmMN3.md"
     },
@@ -1552,7 +1552,7 @@
         "cented"
       ],
       "shared": false,
-      "vol_30d_usd": 83236.84,
+      "vol_30d_usd": 82684.69,
       "proven_links": 8,
       "path": "notes/wallets/5SvCHLjqNHujsxLdQLFUVU5wMKD3rSZZminJ6i1uf9in.md"
     },
@@ -1909,7 +1909,7 @@
         "megga"
       ],
       "shared": false,
-      "vol_30d_usd": 90177.71,
+      "vol_30d_usd": 90174.86,
       "proven_links": 0,
       "path": "notes/wallets/6kJun391DxMKudjiH5K77Hu3EZjQkcz2reAhej9zF789.md"
     },
@@ -2402,7 +2402,7 @@
         "cented"
       ],
       "shared": false,
-      "vol_30d_usd": 65541.93,
+      "vol_30d_usd": 65472.59,
       "proven_links": 13,
       "path": "notes/wallets/8vMzLQ3GJ1UW3qnfSSVcwyhLTJEwTpnSn5pDLogGAHLS.md"
     },
@@ -2572,7 +2572,7 @@
         "megga"
       ],
       "shared": false,
-      "vol_30d_usd": 35992.29,
+      "vol_30d_usd": 34367.93,
       "proven_links": 1,
       "path": "notes/wallets/9c3E6BXiBUwWwu1NWxAVYqzJEpQ43VvdN2DNcdR6TDey.md"
     },
@@ -2649,15 +2649,15 @@
       "type": "wallet",
       "address": "9kscFLnSpZvxLwoFUsYU45he3J9nQfdbHFNKM7nauwg2",
       "short_addr": "9kscFL...uwg2",
-      "label": "megga's Personal Vault #84",
-      "role": "funder",
+      "label": "megga's Trading Wallet #84",
+      "role": "side_wallet",
       "wallet_seq": "84",
       "status": "unproven",
       "traders": [
         "megga"
       ],
       "shared": false,
-      "vol_30d_usd": 0.0,
+      "vol_30d_usd": 57.06,
       "proven_links": 1,
       "path": "notes/wallets/9kscFLnSpZvxLwoFUsYU45he3J9nQfdbHFNKM7nauwg2.md"
     },
@@ -2742,7 +2742,7 @@
         "cented"
       ],
       "shared": false,
-      "vol_30d_usd": 6014.03,
+      "vol_30d_usd": 5837.04,
       "proven_links": 2,
       "path": "notes/wallets/9vY6X8eb6Ff3m4tWMSBfG1uPvAas52sAoyxoef4gJtut.md"
     },
@@ -2980,7 +2980,7 @@
         "megga"
       ],
       "shared": false,
-      "vol_30d_usd": 599.17,
+      "vol_30d_usd": 586.72,
       "proven_links": 1,
       "path": "notes/wallets/AtY2kXdotoYzBuvNp4VWvbWznGWECepWJbt1V7oQ6qQL.md"
     },
@@ -3558,7 +3558,7 @@
         "megga"
       ],
       "shared": false,
-      "vol_30d_usd": 32387.43,
+      "vol_30d_usd": 31989.02,
       "proven_links": 1,
       "path": "notes/wallets/CmDhxm7PLVVRYkg7QbGNNp2cMRWSoFJEJVE85dNwLFvk.md"
     },
@@ -3575,7 +3575,7 @@
         "megga"
       ],
       "shared": false,
-      "vol_30d_usd": 28072.92,
+      "vol_30d_usd": 26669.56,
       "proven_links": 1,
       "path": "notes/wallets/ConBdZC7FhagKFsguMpw4RF5E47w5tTBGVbgdnN8TLJE.md"
     },
@@ -3813,7 +3813,7 @@
         "megga"
       ],
       "shared": false,
-      "vol_30d_usd": 165738.73,
+      "vol_30d_usd": 155971.71,
       "proven_links": 5,
       "path": "notes/wallets/DWHEZ8JnfGtud25Gjhn3MndpTMshNEd12WMu2ciCa7ri.md"
     },
@@ -3915,7 +3915,7 @@
         "cented"
       ],
       "shared": false,
-      "vol_30d_usd": 99889.53,
+      "vol_30d_usd": 99308.42,
       "proven_links": 12,
       "path": "notes/wallets/Donr7v21Hj6ZyyayihXteeDK88kFMbrPepiaNSMyBFTN.md"
     },
@@ -4026,15 +4026,15 @@
       "type": "wallet",
       "address": "EHNYZ5ASkf8HLU5u6K3zNRgb4kBJRcAVbPPMB3qjF1KF",
       "short_addr": "EHNYZ5...F1KF",
-      "label": "megga's Personal Vault #134",
-      "role": "funder",
+      "label": "megga's Trading Wallet #134",
+      "role": "side_wallet",
       "wallet_seq": "134",
       "status": "proven",
       "traders": [
         "megga"
       ],
       "shared": false,
-      "vol_30d_usd": 0.0,
+      "vol_30d_usd": 151.08,
       "proven_links": 2,
       "path": "notes/wallets/EHNYZ5ASkf8HLU5u6K3zNRgb4kBJRcAVbPPMB3qjF1KF.md"
     },
@@ -4238,7 +4238,7 @@
         "decu"
       ],
       "shared": false,
-      "vol_30d_usd": 83616.41,
+      "vol_30d_usd": 79159.85,
       "proven_links": 0,
       "path": "notes/wallets/Ei8ez2245eZDdoTo2XJvV2RZhHMmXHoGMTMuWo7z7Fwu.md"
     },
@@ -5055,7 +5055,7 @@
         "decu"
       ],
       "shared": false,
-      "vol_30d_usd": 2895.07,
+      "vol_30d_usd": 2842.49,
       "proven_links": 0,
       "path": "notes/wallets/HfqckzgVY2L16qYd1W5m674jBFt5jLGNW7iksKFLMJaf.md"
     },
@@ -5174,7 +5174,7 @@
         "cented"
       ],
       "shared": false,
-      "vol_30d_usd": 380589.05,
+      "vol_30d_usd": 377903.76,
       "proven_links": 1,
       "path": "notes/wallets/JDQKDrc1TQgBRvdFh56tkta5sYcDj1SoP52Eiu64rSrT.md"
     },
@@ -5208,7 +5208,7 @@
         "decu"
       ],
       "shared": false,
-      "vol_30d_usd": 0.0,
+      "vol_30d_usd": 244549.77,
       "proven_links": 0,
       "path": "notes/wallets/RTYizu6bjvFTBfiS56cEoqkKRqk5xa5VBKsHQUeUNDs.md"
     },
@@ -5361,7 +5361,7 @@
         "cented"
       ],
       "shared": false,
-      "vol_30d_usd": 43612.98,
+      "vol_30d_usd": 43540.8,
       "proven_links": 28,
       "path": "notes/wallets/n62QUDHwXWCnZyArC9KsP3PqeBzf7WwAMqRLtwUgR7z.md"
     },
