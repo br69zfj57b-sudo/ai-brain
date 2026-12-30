@@ -46,4 +46,4 @@ Plain-English profile of tracked Solana trader decu. Has 15 proven wallets, 47 u
 
 ### Proven Wallets with Highest 30-Day Volume
 
-- None currently over $5,000 in tracker.db (check interim relay findings for relayed volume).
+- None currently over $5,000 in tracker.db (check final relay findings for relayed volume).

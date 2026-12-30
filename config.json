@@ -62,20 +62,12 @@
         "optional": true
       },
       {
-        "path": "/workspace/wallet-network-tracker/relay-proto/STATUS.md",
+        "path": "/workspace/wallet-network-tracker/relay-proto/RELAY-REPORT-FINAL.md",
         "project": "relay-detector",
-        "default_status": "partial",
+        "default_status": "proven",
         "category": "findings",
-        "label": "decu Relay Prototype Status (INTERIM)",
-        "interim": true
-      },
-      {
-        "path": "/workspace/wallet-network-tracker/relay-proto/RELAY-REPORT.md",
-        "project": "relay-detector",
-        "default_status": "partial",
-        "category": "findings",
-        "label": "decu Side-Wallet Relay Report (INTERIM)",
-        "interim": true
+        "label": "decu Side-Wallet Relay Report (Final)",
+        "interim": false
       },
       {
         "path": "/workspace/brain-research/REPORT.md",
