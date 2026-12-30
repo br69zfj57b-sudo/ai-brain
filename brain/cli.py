@@ -61,6 +61,7 @@ def _build_parser() -> argparse.ArgumentParser:
     sub.add_parser("map", help="Generate graph JSON and local desktop HTML bubble map")
 
     p_sc = sub.add_parser("scan-secrets", help="Scan a directory, staged git files, or a .tar.gz archive for secrets")
+    p_sc.add_argument("path_arg", nargs="?", help="Directory or file to scan")
     p_sc.add_argument("--path", help="Directory or file to scan")
     p_sc.add_argument("--staged", action="store_true", help="Scan git staged files (used by pre-commit hook)")
     p_sc.add_argument("--tarball", help="Scan a .tar.gz archive")
@@ -85,7 +86,8 @@ def _cmd_scan_secrets(args: argparse.Namespace, root: Path) -> int:
         findings = scan_paths(paths, root=root)
         target_label = f"{len(paths)} staged file(s)"
     else:
-        target = Path(args.path).resolve() if args.path else root
+        raw_path = args.path or args.path_arg
+        target = Path(raw_path).resolve() if raw_path else root
         findings = scan_directory(target) if target.is_dir() else scan_paths([target], root=root)
         target_label = str(target)
 

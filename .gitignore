@@ -7,6 +7,8 @@
 *.pfx
 *secret*
 *secrets*
+# Keep the scanner module itself tracked; the globs above would otherwise ignore it.
+!brain/secrets.py
 *.token
 credentials.json
 
