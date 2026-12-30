@@ -1,0 +1,109 @@
+{
+  "timezone": "Europe/Berlin",
+  "sources": {
+    "tracker_db": "/workspace/wallet-network-tracker/app/data/tracker.db",
+    "markdown_docs": [
+      {
+        "path": "/workspace/wallet-network-tracker/MASTER-PLAN.md",
+        "project": "axiom-wallet-tracker",
+        "default_status": "proven",
+        "category": "decisions",
+        "label": "Wallet Tracker Master Plan"
+      },
+      {
+        "path": "/workspace/wallet-network-tracker/AUDIT-REPORT.md",
+        "project": "axiom-wallet-tracker",
+        "default_status": "proven",
+        "category": "findings",
+        "label": "Wallet Tracker Verification Audit 1"
+      },
+      {
+        "path": "/workspace/wallet-network-tracker/AUDIT-REPORT-2.md",
+        "project": "axiom-wallet-tracker",
+        "default_status": "proven",
+        "category": "findings",
+        "label": "Wallet Tracker Audit Report 2"
+      },
+      {
+        "path": "/workspace/wallet-network-tracker/DETECTION-SPEC.md",
+        "project": "axiom-wallet-tracker",
+        "default_status": "proven",
+        "category": "decisions",
+        "label": "Connected-Wallet Detection Spec"
+      },
+      {
+        "path": "/workspace/wallet-network-tracker/PLAN.md",
+        "project": "axiom-wallet-tracker",
+        "default_status": "proven",
+        "category": "decisions",
+        "label": "Wallet Tracker Architecture Plan"
+      },
+      {
+        "path": "/workspace/wallet-network-tracker/ROADMAP.md",
+        "project": "axiom-wallet-tracker",
+        "default_status": "proven",
+        "category": "decisions",
+        "label": "Wallet Tracker Roadmap"
+      },
+      {
+        "path": "/workspace/decu-ownership/STATUS.md",
+        "project": "axiom-wallet-tracker",
+        "default_status": "partial",
+        "category": "findings",
+        "label": "decu Ownership Work Status (INTERIM)",
+        "interim": true
+      },
+      {
+        "path": "/workspace/decu-ownership/decu-ownership-report.md",
+        "project": "axiom-wallet-tracker",
+        "default_status": "proven",
+        "category": "findings",
+        "label": "decu Ownership Report",
+        "optional": true
+      },
+      {
+        "path": "/workspace/wallet-network-tracker/relay-proto/STATUS.md",
+        "project": "relay-detector",
+        "default_status": "partial",
+        "category": "findings",
+        "label": "decu Relay Prototype Status (INTERIM)",
+        "interim": true
+      },
+      {
+        "path": "/workspace/wallet-network-tracker/relay-proto/RELAY-REPORT.md",
+        "project": "relay-detector",
+        "default_status": "partial",
+        "category": "findings",
+        "label": "decu Side-Wallet Relay Report (INTERIM)",
+        "interim": true
+      },
+      {
+        "path": "/workspace/brain-research/REPORT.md",
+        "project": "brain",
+        "default_status": "proven",
+        "category": "findings",
+        "label": "AI Brain Research Report"
+      }
+    ],
+    "desktop_projects": [
+      {
+        "name": "PumpFun-Launch-System",
+        "slug": "pumpfun-launch-system",
+        "path": "/workspace/brain-sources/desktop/PumpFun-Launch-System",
+        "source_prefix": "desktop/PumpFun-Launch-System"
+      },
+      {
+        "name": "Block-0-Desk",
+        "slug": "block-0-desk",
+        "path": "/workspace/brain-sources/desktop/Block-0-Desk",
+        "source_prefix": "desktop/Block-0-Desk"
+      },
+      {
+        "name": "Memescope-Bundle-Radar",
+        "slug": "memescope-bundle-radar",
+        "path": "/workspace/brain-sources/desktop/Memescope-Bundle-Radar",
+        "source_prefix": "desktop/Memescope-Bundle-Radar"
+      }
+    ]
+  }
+}
