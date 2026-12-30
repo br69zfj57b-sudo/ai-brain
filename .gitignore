@@ -1,0 +1,35 @@
+# Secrets and environment files
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.pfx
+*secret*
+*secrets*
+# Keep the scanner module itself tracked; the globs above would otherwise ignore it.
+!brain/secrets.py
+*.token
+credentials.json
+
+# Rebuildable local search index
+index/
+*.sqlite
+*.sqlite3
+*.db
+*.db-wal
+*.db-shm
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db
+*.tmp
+*.swp
