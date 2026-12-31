@@ -1,0 +1,67 @@
+[
+  {
+    "trackedWalletAddress": "H31vEBxSJk1nQdUN11qZgZyhScyShhscKhvhZZU3dQoU",
+    "name": "megga · Main",
+    "emoji": "🟢",
+    "alertsOnToast": true,
+    "alertsOnBubble": true,
+    "alertsOnFeed": true,
+    "groups": [
+      "megga"
+    ],
+    "sound": "none",
+    "highlightColor": null
+  },
+  {
+    "trackedWalletAddress": "DWHEZ8JnfGtud25Gjhn3MndpTMshNEd12WMu2ciCa7ri",
+    "name": "megga · Trade 1",
+    "emoji": "🟢",
+    "alertsOnToast": true,
+    "alertsOnBubble": true,
+    "alertsOnFeed": true,
+    "groups": [
+      "megga"
+    ],
+    "sound": "none",
+    "highlightColor": null
+  },
+  {
+    "trackedWalletAddress": "3vZ6kJt9E6B5GxvgSzzCkH9kY1HD3QDJQR1LoAiu5j32",
+    "name": "megga · Trade 2",
+    "emoji": "🟢",
+    "alertsOnToast": true,
+    "alertsOnBubble": true,
+    "alertsOnFeed": true,
+    "groups": [
+      "megga"
+    ],
+    "sound": "none",
+    "highlightColor": null
+  },
+  {
+    "trackedWalletAddress": "9c3E6BXiBUwWwu1NWxAVYqzJEpQ43VvdN2DNcdR6TDey",
+    "name": "megga · Trade 3",
+    "emoji": "🟢",
+    "alertsOnToast": true,
+    "alertsOnBubble": true,
+    "alertsOnFeed": true,
+    "groups": [
+      "megga"
+    ],
+    "sound": "none",
+    "highlightColor": null
+  },
+  {
+    "trackedWalletAddress": "ConBdZC7FhagKFsguMpw4RF5E47w5tTBGVbgdnN8TLJE",
+    "name": "megga · Trade 4",
+    "emoji": "🟢",
+    "alertsOnToast": true,
+    "alertsOnBubble": true,
+    "alertsOnFeed": true,
+    "groups": [
+      "megga"
+    ],
+    "sound": "none",
+    "highlightColor": null
+  }
+]

@@ -8,3 +8,5 @@ Saved because the tracker app is not in git anywhere else, and the user plans to
 - `SHA256SUMS`: checksums.
 
 There are no secrets in here. The Helius keys live only in the Shell environment.
+
+Later addition: `final-import/` contains the final approved Axiom import files and `app/scripts/export-axiom-trading.ts`, created after this backup. See `final-import/README.md`; it has its own checksum file.

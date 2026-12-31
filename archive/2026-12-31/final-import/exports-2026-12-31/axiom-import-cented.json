@@ -1,0 +1,119 @@
+[
+  {
+    "trackedWalletAddress": "CyaE1VxvBrahnPWkqm5VsdCvyS2QmNht2UFrKJHga54o",
+    "name": "cented · Main",
+    "emoji": "🟢",
+    "alertsOnToast": true,
+    "alertsOnBubble": true,
+    "alertsOnFeed": true,
+    "groups": [
+      "cented"
+    ],
+    "sound": "none",
+    "highlightColor": null
+  },
+  {
+    "trackedWalletAddress": "8YcbyX92UHTU23HZv3ccP9o13qibErQkKaUjoxqxd7SJ",
+    "name": "cented · Side 1",
+    "emoji": "🟢",
+    "alertsOnToast": true,
+    "alertsOnBubble": true,
+    "alertsOnFeed": true,
+    "groups": [
+      "cented"
+    ],
+    "sound": "none",
+    "highlightColor": null
+  },
+  {
+    "trackedWalletAddress": "3P6etC8pn8ofp9uVE12kEqwd79KaWBNwHCYNTn4cn4Hp",
+    "name": "cented · Side 2",
+    "emoji": "🟢",
+    "alertsOnToast": true,
+    "alertsOnBubble": true,
+    "alertsOnFeed": true,
+    "groups": [
+      "cented"
+    ],
+    "sound": "none",
+    "highlightColor": null
+  },
+  {
+    "trackedWalletAddress": "5SvCHLjqNHujsxLdQLFUVU5wMKD3rSZZminJ6i1uf9in",
+    "name": "cented · Side 3",
+    "emoji": "🟢",
+    "alertsOnToast": true,
+    "alertsOnBubble": true,
+    "alertsOnFeed": true,
+    "groups": [
+      "cented"
+    ],
+    "sound": "none",
+    "highlightColor": null
+  },
+  {
+    "trackedWalletAddress": "Donr7v21Hj6ZyyayihXteeDK88kFMbrPepiaNSMyBFTN",
+    "name": "cented · Side 4",
+    "emoji": "🟢",
+    "alertsOnToast": true,
+    "alertsOnBubble": true,
+    "alertsOnFeed": true,
+    "groups": [
+      "cented"
+    ],
+    "sound": "none",
+    "highlightColor": null
+  },
+  {
+    "trackedWalletAddress": "8vMzLQ3GJ1UW3qnfSSVcwyhLTJEwTpnSn5pDLogGAHLS",
+    "name": "cented · Side 5",
+    "emoji": "🟢",
+    "alertsOnToast": true,
+    "alertsOnBubble": true,
+    "alertsOnFeed": true,
+    "groups": [
+      "cented"
+    ],
+    "sound": "none",
+    "highlightColor": null
+  },
+  {
+    "trackedWalletAddress": "n62QUDHwXWCnZyArC9KsP3PqeBzf7WwAMqRLtwUgR7z",
+    "name": "cented · Side 6",
+    "emoji": "🟢",
+    "alertsOnToast": true,
+    "alertsOnBubble": true,
+    "alertsOnFeed": true,
+    "groups": [
+      "cented"
+    ],
+    "sound": "none",
+    "highlightColor": null
+  },
+  {
+    "trackedWalletAddress": "JDQKDrc1TQgBRvdFh56tkta5sYcDj1SoP52Eiu64rSrT",
+    "name": "cented · Trade 1",
+    "emoji": "🟢",
+    "alertsOnToast": true,
+    "alertsOnBubble": true,
+    "alertsOnFeed": true,
+    "groups": [
+      "cented"
+    ],
+    "sound": "none",
+    "highlightColor": null
+  },
+  {
+    "trackedWalletAddress": "9vY6X8eb6Ff3m4tWMSBfG1uPvAas52sAoyxoef4gJtut",
+    "name": "cented · Trade 2",
+    "emoji": "🟢",
+    "alertsOnToast": true,
+    "alertsOnBubble": true,
+    "alertsOnFeed": true,
+    "groups": [
+      "cented"
+    ],
+    "sound": "none",
+    "highlightColor": null
+  }
+]

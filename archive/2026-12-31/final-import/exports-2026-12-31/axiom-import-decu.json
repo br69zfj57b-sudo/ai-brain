@@ -1,0 +1,54 @@
+[
+  {
+    "trackedWalletAddress": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
+    "name": "decu · Main",
+    "emoji": "🟢",
+    "alertsOnToast": true,
+    "alertsOnBubble": true,
+    "alertsOnFeed": true,
+    "groups": [
+      "decu"
+    ],
+    "sound": "none",
+    "highlightColor": null
+  },
+  {
+    "trackedWalletAddress": "4hQZ1GtLTvAzetszCcWrb8zxiuVvEt85Bb7y6VNzA2ve",
+    "name": "decu · Side 1",
+    "emoji": "🟢",
+    "alertsOnToast": true,
+    "alertsOnBubble": true,
+    "alertsOnFeed": true,
+    "groups": [
+      "decu"
+    ],
+    "sound": "none",
+    "highlightColor": null
+  },
+  {
+    "trackedWalletAddress": "9k4kV6mHCcnTbqLrudMH8kQyKeMYJye62WaraHaGAqr5",
+    "name": "decu · Side 2",
+    "emoji": "🟢",
+    "alertsOnToast": true,
+    "alertsOnBubble": true,
+    "alertsOnFeed": true,
+    "groups": [
+      "decu"
+    ],
+    "sound": "none",
+    "highlightColor": null
+  },
+  {
+    "trackedWalletAddress": "6yCLZ7XWwZefPGMeJLHuZJm1v9faYsWNQ4RiAFHrFxnV",
+    "name": "decu · Side 3",
+    "emoji": "🟢",
+    "alertsOnToast": true,
+    "alertsOnBubble": true,
+    "alertsOnFeed": true,
+    "groups": [
+      "decu"
+    ],
+    "sound": "none",
+    "highlightColor": null
+  }
+]
