@@ -5,7 +5,7 @@ category: wallets
 status: proven
 trust: reviewed
 created_at: "2026-12-30 13:22 CET"
-updated_at: "2026-12-30 21:02 CET"
+updated_at: "2026-12-31 01:56 CET"
 tags: [wallet, proven, cented]
 meta_address: 4bqUYx23GqZvaLrVwDdaw6L2vB1bbxmusXQVciLB51K8
 meta_label: "cented's Trading Wallet #10"
@@ -27,19 +27,19 @@ Full Solana address: `4bqUYx23GqZvaLrVwDdaw6L2vB1bbxmusXQVciLB51K8`. Linked to t
 - **[proven]** `f_becaf6a6d427`: Under trader cented, wallet 4bqUYx23GqZvaLrVwDdaw6L2vB1bbxmusXQVciLB51K8 is labeled 'cented's Trading Wallet #10' (role: side_wallet) with ownership verdict 'proven' (Strong link (direct transfer) to a proven wallet, confirmed on the blockchain.).
   - source: `tracker.db:wallet_nodes#grp_18234c9626bb4f6c:4bqUYx23GqZvaLrVwDdaw6L2vB1bbxmusXQVciLB51K8`
   - valid_from: `2026-12-30 13:22 CET`
-  - saved_at: `2026-12-30 21:02 CET`
+  - saved_at: `2026-12-31 01:56 CET`
 - **[proven]** `f_f56af933c61f`: 30-day trade stats for 4bqUYx23GqZvaLrVwDdaw6L2vB1bbxmusXQVciLB51K8 (cented): 0 buys, 0 sells, volume $0.00, realized PnL $0.00 (stats status: complete).
   - source: `tracker.db:wallet_nodes#grp_18234c9626bb4f6c:4bqUYx23GqZvaLrVwDdaw6L2vB1bbxmusXQVciLB51K8`
-  - valid_from: `2026-12-30 19:47 CET`
-  - saved_at: `2026-12-30 21:02 CET`
+  - valid_from: `2026-12-31 01:11 CET`
+  - saved_at: `2026-12-31 01:56 CET`
 - **[proven]** `f_b90da095b943`: Proven link to 8vMzLQ3GJ1UW3qnfSSVcwyhLTJEwTpnSn5pDLogGAHLS: Transferred tokens directly (2 transfers). Sample tx: aKfRX7rtCZmYRthkoEExRjfU5KCSxRDgmcvg11LrQFWodzU7aRbX8kBFMoexChbgb1uHTcW7zB5wMDiZw9k6cYc
   - source: `tracker.db:wallet_edges#grp_18234c9626bb4f6c::4bqUYx23GqZvaLrVwDdaw6L2vB1bbxmusXQVciLB51K8::8vMzLQ3GJ1UW3qnfSSVcwyhLTJEwTpnSn5pDLogGAHLS::direct_transfer`
   - valid_from: `2026-08-12 23:38 CEST`
-  - saved_at: `2026-12-30 21:02 CET`
+  - saved_at: `2026-12-31 01:56 CET`
 - **[unproven]** `f_7291c92b41d6`: Also has 1 non-proven (strong/possible) link(s) in tracker.db.
   - source: `tracker.db:wallet_edges#wallet=4bqUYx23GqZvaLrVwDdaw6L2vB1bbxmusXQVciLB51K8`
-  - valid_from: `2026-12-30 21:02 CET`
-  - saved_at: `2026-12-30 21:02 CET`
+  - valid_from: `2026-12-31 01:56 CET`
+  - saved_at: `2026-12-31 01:56 CET`
 
 ## Conclusions
 
