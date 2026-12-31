@@ -2,6 +2,13 @@
 
 Read this short note first at the start of any session. Keep it under 200 lines.
 
+## Latest Handoff (read first)
+- Updated 2026-12-31 16:25 CET. The user is moving to a different model. Start with the handoff note `inbox/inbox-user-goal-switch-model-without-losing-data-hando-9e011f.md`, which lists where everything lives, the open decisions and the standing rules.
+- Current results: `inbox/inbox-container-wallet-check-cented-and-megga-final-20-88aacd.md` (final cented and megga lists), `inbox/inbox-megga-ownership-review-and-solpump-casino-findin-a7a5f6.md` and `inbox/inbox-cented-vs-megga-how-their-wallet-networks-differ-3a3156.md`.
+- Next build: `inbox/inbox-one-paste-wallet-pipeline-plan-deferred-for-usag-c9a25a.md`, which waits for the usage reset on Monday 2027-01-04 at 14:15 CET and the user's go-ahead.
+- Code and data backup of the tracker app: `archive/2026-12-31/` (see its README).
+- Do not run a full `bin/brain sync` until the timestamp-rewrite bug is fixed. Commit single notes with git instead.
+
 ## Working Preferences (Plain English)
 - **Plain English everywhere (ELI5):** Skip crypto jargon and cryptic labels in chat, notes, and UI.
 - **Time zone:** Always show dates and times in **Europe/Berlin (CET/CEST)**.
