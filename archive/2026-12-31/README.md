@@ -1,4 +1,4 @@
-# Wallet tracker backup, 31 Dec 2026 16:22 CET
+# Wallet tracker backup, 31 Dec 2026 (refreshed 16:30 CET after the megga casino update)
 
 Saved because the tracker app is not in git anywhere else, and the user plans to move to a different model.
 
