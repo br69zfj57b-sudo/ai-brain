@@ -43,3 +43,6 @@ Read this short note first at the start of any session. Keep it under 200 lines.
 ## Keeping the Brain Updated
 
 After finishing each piece of work, run /workspace/brain/bin/brain sync. It reads changed sources, checks for secrets, runs tests, and saves to the private GitHub repo only when something changed. The three Mac Desktop folders stay read-only and are refreshed twice a day with the steps in README.md.
+
+## Coding-assistant memory
+Coding assistants can use the brainmaxxing skills: `/reflect`, `/meditate`, `/ruminate`, `/plan`, and `/review`. Start from `brain/index.md` and `CLAUDE.md`.
